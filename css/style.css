@@ -1,0 +1,195 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.todo-container {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+}
+
+/* Formulir Input */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#task-input {
+    flex-grow: 1; /* Ambil sisa ruang */
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#date-input {
+    padding: 10px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif; /* Jaga konsistensi font */
+}
+
+#add-button {
+    min-width: 45px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#add-button:hover {
+    background-color: #0056b3;
+}
+
+/* Tombol Kontrol */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.controls button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+#filter-button {
+    background-color: #6c757d;
+    color: white;
+}
+
+#filter-button:hover {
+    background-color: #5a6268;
+}
+
+#delete-all-button {
+    background-color: #dc3545;
+    color: white;
+}
+
+#delete-all-button:hover {
+    background-color: #c82333;
+}
+
+/* Header Daftar Tugas */
+.todo-list-header {
+    display: flex;
+    font-weight: bold;
+    color: #4a4a4a;
+    padding: 10px 15px;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 5px;
+}
+
+.header-task { flex: 3; }
+.header-date { flex: 2; }
+.header-status { flex: 1.5; }
+.header-actions { flex: 1.5; text-align: center; }
+
+/* Daftar Tugas */
+#todo-list {
+    list-style: none;
+}
+
+#todo-list .no-task {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Item Tugas Individual */
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #fdfdfd;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+.todo-item:hover {
+    background-color: #f9f9f9;
+}
+
+/* Status Selesai */
+.todo-item.completed .task-text,
+.todo-item.completed .task-date {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.todo-item.completed .task-status {
+    color: green;
+    font-weight: bold;
+}
+
+.task-text { flex: 3; word-break: break-word; }
+.task-date { flex: 2; font-size: 14px; color: #555; }
+.task-status { flex: 1.5; font-size: 14px; font-style: italic; }
+
+.task-actions {
+    flex: 1.5;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.task-actions button {
+    padding: 5px 8px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-done {
+    background-color: #28a745;
+    color: white;
+}
+.btn-done:hover { background-color: #218838; }
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+}
+.btn-delete:hover { background-color: #c82333; }
+
+/* Sembunyikan item saat difilter */
+.hidden {
+    display: none;
+}
